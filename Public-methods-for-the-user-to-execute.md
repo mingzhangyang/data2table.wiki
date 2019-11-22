@@ -1,53 +1,59 @@
-* setRowsPerPage
+* **setRowsPerPage**
 
-```
-setRowsPerPage is used to set and update _rowsPerPage and _totalPages
+    ```
+    setRowsPerPage is used to set and update _rowsPerPage and _totalPages
 
-    @param n: int from [5, 10, 20, 50, 100, 200]
-```
+      @param n: int from [5, 10, 20, 50, 100, 200]
 
-* setFormatter
+    ```
 
-```
-formatter to create customized elements with the data, the provided func should return an document element object or innerHTML
-   @param colName
-   @param func
-```
+* **setFormatter**
 
-* configureColumn
+    ```
+    formatter to create customized elements with the data, the provided func should return an document element object or innerHTML
+       @param colName
+       @param func
+    ```
 
-```customize a column to show
-   @param name: string, column name
-   @param obj: object, an object describing the column
-```
+* **configureColumn**
 
-* configureLayout
+    ```
+    customize a column to show
+       @param name: string, column name
+       @param obj: object, an object describing the column
+    ```
 
-```configureLayout method set configuration property
-   @param prop: string
-   @param value: boolean | string
-```
+* **configureLayout**
 
-* setShownColumns
+    ```
+    configureLayout method set configuration property
+       @param prop: string
+       @param value: boolean | string
+    ```
 
-```set the shown columns and hidden columns
-   @param arr: array of strings (column names)
-```
+* **setShownColumns**
 
-* addFilter
+    ```
+    set the shown columns and hidden columns
+       @param arr: array of strings (column names)
+    ```
 
-```set a faceting column
-   @param colName
-   @param type, currently supporting value faceting only
-```
+* **addFilter**
 
-* setFirstCloumnType
+    ```
+    set a faceting column
+       @param colName
+       @param type, currently supporting value faceting only
+    ```
 
-```set the type of the first column
-   @param type, <string>, number | checkbox | image | custom
-   @param elementDescriptor <object>, e.g. {tagName: 'div', className: 'my-class', text: 'some text'}
-```
+* **setFirstCloumnType**
 
-* generate
+    ```
+    set the type of the first column
+       @param type, <string>, number | checkbox | image | custom
+       @param elementDescriptor <object>, e.g. {tagName: 'div', className: 'my-class', text: 'some text'}
+    ```
+
+* **generate**
 
 ```Users should execute this function to generate the table```
