@@ -1,7 +1,7 @@
 * **setRowsPerPage**
 
     ```
-    setRowsPerPage is used to set and update the number of rows displayed per page
+    it is used to set and update the number of rows displayed per page
 
       @param n: int from [5, 10, 20, 50, 100, 200]
 
@@ -10,8 +10,8 @@
 * **setFormatter**
 
     ```
-    formatter to create customized elements with the data, the provided `func` should return 
-    an document element object or innerHTML
+    set the formatter for a specific column to create customized elements with the data, the provided 
+    `func` should return an document element object or innerHTML
        @param colName
        @param func
     ```
