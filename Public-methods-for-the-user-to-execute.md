@@ -1,7 +1,7 @@
 * **setRowsPerPage**
 
     ```
-    setRowsPerPage is used to set and update _rowsPerPage and _totalPages
+    setRowsPerPage is used to set and update the number of rows displayed per page
 
       @param n: int from [5, 10, 20, 50, 100, 200]
 
@@ -10,7 +10,8 @@
 * **setFormatter**
 
     ```
-    formatter to create customized elements with the data, the provided func should return an document element object or innerHTML
+    formatter to create customized elements with the data, the provided `func` should return 
+    an document element object or innerHTML
        @param colName
        @param func
     ```
@@ -43,7 +44,7 @@
     ```
     set a faceting column
        @param colName
-       @param type, currently supporting value faceting only
+       @param type (optional, default="value"), currently supporting value faceting only
     ```
 
 * **setFirstCloumnType**
@@ -56,4 +57,6 @@
 
 * **generate**
 
-```Users should execute this function to generate the table```
+    ```
+    Users should execute this function to generate the table
+    ```
